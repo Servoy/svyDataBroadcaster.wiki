@@ -107,5 +107,13 @@ Use this method to send discrete data broadcast messages to remote servers when 
 
  * @return {{success:Boolean, error:String, httpStatus:Number}}
 
+## Compatibility
+This Module is compatible with Servoy versions **8x** and **7x**. 
+It has not been tested with 6x, but should function w/o issue.
+
+## Dependencies
+This module has the following dependencies:
+* [**svyUtils**](https://github.com/Servoy/svyUtils#svyutils) project [v1.0.0](https://github.com/Servoy/svyUtils/releases/tag/v1.0.0) or higher
+
 ## License
 This module is released under the MIT License
